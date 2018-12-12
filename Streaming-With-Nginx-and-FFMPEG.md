@@ -8,7 +8,7 @@
 * Nginx 
 https://github.com/illuspas/nginx-rtmp-win32/releases/tag/v1.0
 * FFMPEG
-https://github.com/illuspas/nginx-rtmp-win32/releases/tag/v1.0
+https://ffmpeg.zeranoe.com/builds/
 
 **Como Instalar:**
 **FFMPEG:**
