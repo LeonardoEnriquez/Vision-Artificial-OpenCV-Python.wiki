@@ -5,8 +5,8 @@
 * FFMPEG
 
 **Descargar:**
-Nginx 
+* Nginx 
 https://github.com/illuspas/nginx-rtmp-win32/releases/tag/v1.0
-FFMPEG
+* FFMPEG
 https://github.com/illuspas/nginx-rtmp-win32/releases/tag/v1.0
 
