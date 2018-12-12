@@ -14,6 +14,7 @@ https://ffmpeg.zeranoe.com/builds/
 **FFMPEG:**
 * Solo seguir las instrucciones al instalar FFMPEG 
 * Agregarlo a las variables de entorno
+
 **NGINX:**
 * Poner la carpeta de nginx en C:\\
 * Agregarlo a las variables de entorno
