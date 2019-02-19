@@ -21,6 +21,10 @@ cd nginx-1.15.8
 make
 sudo make install 
 
+Verificar nginx.conf
+/usr/local/nginx/conf/nginx.conf
+el modulo de rtmp
+
 Ejecutamos Nginx
 sudo /usr/local/nginx/sbin/nginx
 
