@@ -32,6 +32,9 @@ Ahora realizamos la instalacion de ffmpeg
 sudo apt-get install ffmpeg
 
 
-
+Ejecutamos para empezar la transmision alguna de estas configuraciones
+avconv -f video4linux2 -r 10 -i /dev/video0 -pix_fmt yuv420p -r 10 -f flv rtmp://127.0.0.1/live
+avconv -f video4linux2 -i /dev/video0 -c:v libx264 -pix_fmt yuv420p -an -f flv rtmp://127.0.0.1/live
+ffmpeg -f video4linux2 -i /dev/video0 -c:v libx264 -an -f flv rtmp://127.0.0.1/live
 
 
